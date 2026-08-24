@@ -1,0 +1,19 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Node (caso use ferramentas de build futuramente)
+node_modules/
+npm-debug.log*
+
+# Temp / Logs
+*.log
+*.tmp
+
+# Env files
+.env
+.env.local
